@@ -1,0 +1,6 @@
+Not ready yet...
+
+But it can convert Kicad-made DXF file to GRBL.
+So you just sent it to laser...
+
+Settings are hardcoded now
